@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f8cbd7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Riddhi Birthday" />
+  <title>Happy Birthday Riddhi</title>
+
+  <link rel="preload" as="image" href="assets/screens/intro.png" />
+  <link rel="preload" as="image" href="assets/screens/home.png" />
+  <link rel="preload" as="image" href="assets/screens/balloons.png" />
+  <link rel="preload" as="image" href="assets/screens/memories.png" />
+  <link rel="preload" as="image" href="assets/screens/cake-letter.png" />
+
+  <link rel="stylesheet" href="css/style.css?v=balloons1" />
+</head>
+<body>
+  <main class="app" aria-label="Happy Birthday Riddhi web app">
+    <section class="screen is-active" id="introScreen" data-screen="intro">
+<img class="screen-art" src="assets/screens/intro.png" alt="Happy Birthday Riddhi intro page" />
+<button class="hotspot intro-open" data-go="home" aria-label="Open your surprise"></button>
+      <div class="open-magic" id="openMagic" aria-hidden="true">
+        <div class="magic-glow"></div>
+        <div class="magic-message">
+          <span>♡</span>
+          <p>Opening your little birthday world...</p>
+          <span>♡</span>
+        </div>
+        <div class="magic-sparkles">
+          <i>✦</i>
+          <i>♡</i>
+          <i>✨</i>
+          <i>✧</i>
+          <i>♡</i>
+          <i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="homeScreen" data-screen="home">
+      <img class="screen-art" src="assets/screens/home.png" alt="Birthday home menu page" />
+
+      <button class="hotspot home-menu" data-toast="Made with love by Zanku, just for My Queen Riddhi 💗" aria-label="About this surprise"></button>
+      <button class="hotspot music-btn home-music" data-music aria-label="Music button"></button>
+      <button class="hotspot home-heart-message" data-heartbeat aria-label="Heartbeat message"></button>
+
+      <button class="hotspot card-memories" data-go="memories" aria-label="Open memories"></button>
+      <button class="hotspot card-reasons" data-go="reasons" aria-label="Open reasons I love you"></button>
+      <button class="hotspot card-balloons" data-go="balloons" aria-label="Open balloons"></button>
+      <button class="hotspot card-cake" data-go="cake" aria-label="Open cake page"></button>
+<button class="hotspot card-letter" data-go="letter" aria-label="Open personal letter"></button>
+    </section>
+
+    <section class="screen" id="balloonsScreen" data-screen="balloons">
+      <img class="screen-art" src="assets/screens/balloons.png" alt="Balloons birthday page" />
+
+<div class="balloon-layer" aria-label="Birthday balloons">
+  <button class="balloon-hit hit-1" data-balloon-note="Happy birthday, my queen 💗" aria-label="Open birthday balloon one"></button>
+  <button class="balloon-hit hit-2" data-balloon-note="28 looks so beautiful on you ✨" aria-label="Open birthday balloon two"></button>
+  <button class="balloon-hit hit-3" data-balloon-note="You make life feel softer and sweeter 💕" aria-label="Open birthday balloon three"></button>
+  <button class="balloon-hit hit-4" data-balloon-note="You are my favorite blessing, Riddhi 💗" aria-label="Open birthday balloon four"></button>
+  <button class="balloon-hit hit-5" data-balloon-note="I hope this year gives you everything your heart wants 🎀" aria-label="Open birthday balloon five"></button>
+  <button class="balloon-hit hit-6" data-balloon-note="You deserve the softest love and the happiest days 🥺" aria-label="Open birthday balloon six"></button>
+  <button class="balloon-hit hit-7" data-balloon-note="My heart celebrates you today and always 💗" aria-label="Open birthday balloon seven"></button>
+</div>
+      <button class="hotspot back-btn" data-go="home" aria-label="Back to home"></button>
+      <button class="hotspot music-btn" data-music aria-label="Music button"></button>
+    </section>
+
+    <section class="screen" id="memoriesScreen" data-screen="memories">
+      <img class="screen-art" src="assets/screens/memories.png" alt="Memories carousel page" />
+
+      <div class="memory-clean-card" aria-hidden="true"></div>
+      <img class="memory-polaroid" id="memoryPolaroid" src="assets/memories/memory-01-hotel-room-selfie.png" alt="Memory photo" />
+      <div class="memory-dots" id="memoryDots" aria-hidden="true"></div>
+
+      <button class="hotspot back-btn" data-go="home" aria-label="Back to home"></button>
+      <button class="hotspot music-btn" data-music aria-label="Music button"></button>
+      <button class="hotspot memory-left" data-memory-nav="prev" aria-label="Previous memory"></button>
+      <button class="hotspot memory-right" data-memory-nav="next" aria-label="Next memory"></button>
+    </section>
+
+    <section class="screen reasons-screen" id="reasonsScreen" data-screen="reasons">
+      <div class="reasons-bg-hearts" aria-hidden="true">
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+      </div>
+
+      <button class="reasons-icon-btn reasons-back" data-go="home" aria-label="Back to home">‹</button>
+      <button class="reasons-icon-btn reasons-music" data-music aria-label="Music button">♪</button>
+
+      <div class="reasons-content">
+        <p class="reasons-kicker">for my queen</p>
+        <h1>Reasons I Love You</h1>
+        <p class="reasons-subtitle">Tap each heart to open a tiny love note.</p>
+
+        <div class="reasons-grid">
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 01</span>
+            <span class="reason-back">You make ordinary days feel soft, warm, and special.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 02</span>
+            <span class="reason-back">Your smile has a way of making everything feel okay.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 03</span>
+            <span class="reason-back">You care so deeply, even in the smallest little ways.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 04</span>
+            <span class="reason-back">You are my favorite person to laugh with.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 05</span>
+            <span class="reason-back">You make me want to become a better man every day.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 06</span>
+            <span class="reason-back">You are beautiful in a way that feels like home.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 07</span>
+            <span class="reason-back">You have the sweetest heart, even when you try to hide it.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 08</span>
+            <span class="reason-back">You make love feel peaceful, safe, and real.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 09</span>
+            <span class="reason-back">You are my calm, my joy, and my favorite blessing.</span>
+          </button>
+
+          <button class="reason-card" data-reason-card>
+            <span class="reason-front">♡ 10</span>
+            <span class="reason-back">Because my heart chooses you, again and again. 💗</span>
+          </button>
+        </div>
+
+        <p class="reasons-footer">More reasons coming forever...</p>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen" data-screen="letter">
+      <div class="letter-bg-hearts" aria-hidden="true">
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+      </div>
+
+      <button class="letter-page-btn letter-back" data-go="home" aria-label="Back to home">‹</button>
+      <button class="letter-page-btn letter-music" data-music aria-label="Music button">♪</button>
+
+      <div class="personal-letter-card">
+        <p class="personal-letter-kicker">a letter from Zanku</p>
+        <h1>Dear Riddhi,</h1>
+
+        <div class="personal-letter-body">
+          <p>
+            Many, many happy returns of the day, my love. Happy 28th Birthday. 💗
+          </p>
+
+          <p>
+            I love you so much, and I hope this year brings you nothing but joy, happiness, peace,
+            and everything your heart has been waiting for. I pray that God blesses you with success,
+            good health, and brings you closer to the career and future you dream of as a nurse.
+          </p>
+
+          <p>
+            I want to be by your side as you achieve every goal, every dream, and every little wish
+            you have ever imagined, whether that is buying our home, getting the car you want,
+            traveling the world together, or building the beautiful life we always talk about.
+          </p>
+
+          <p>
+            On your special day, I just want you to know how proud I am of you. I am proud of your
+            heart, your strength, your kindness, and the way you care for people every single day.
+            I am so blessed to call you mine.
+          </p>
+
+          <p>
+            I hope you like this little surprise. I made it with so much love, just for you.
+          </p>
+
+          <p class="personal-letter-ending">
+            Happy Birthday, my beautiful Riddhi. I love you always.
+          </p>
+
+          <p class="personal-letter-signature">
+            Love,<br />
+            Zanku 💗
+          </p>
+        </div>
+      </div>
+    </section>
+
+<section class="screen" id="cakeScreen" data-screen="cake">
+  <img class="screen-art" src="assets/screens/cake-letter.png" alt="Cake and letter birthday page" />
+
+  <button class="hotspot back-btn" data-go="home" aria-label="Back to home"></button>
+  <button class="hotspot music-btn" data-music aria-label="Music button"></button>
+  <button class="hotspot cake-area" data-toast="Make a wish, birthday girl ✨" aria-label="Cake area"></button>
+<button class="hotspot letter-area letter-pulse-hint" data-letter-open aria-label="Open birthday letter"></button>
+
+  <div class="cake-letter-modal" id="cakeLetterModal" aria-hidden="true">
+    <div class="cake-letter-card">
+      <button class="letter-close" data-letter-close aria-label="Close birthday letter">×</button>
+
+      <h2>Happy Birthday, Riddhi 💗</h2>
+      <p class="letter-from">From Mom, Shrey, Vasu, and Zanku,</p>
+
+      <p>
+        We love you so much. We are so proud of you, not just for everything you have achieved,
+        but for the kind, caring, and beautiful person you are.
+      </p>
+
+      <p>
+        You save lives, comfort people, and give your heart to others every single day.
+        We are so blessed to have you in our lives, and we hope you always remember how deeply
+        loved and appreciated you are.
+      </p>
+
+      <p class="letter-ending">
+        Happy 28th Birthday, our beautiful Riddhi. 💕
+      </p>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <audio id="openSound" preload="auto">
+    <source src="assets/music/open-sparkle.mp3" type="audio/mpeg" />
+  </audio>
+
+  <audio id="birthdayMusic" preload="auto">
+    <source src="assets/music/birthday-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/app.js?v=balloons1"></script>
+</body>
+</html>
